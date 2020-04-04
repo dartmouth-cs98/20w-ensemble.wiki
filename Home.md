@@ -20,6 +20,8 @@
 * look for ways to make the application seem less like an app or a game, and more like real life (for example removing balls on top of orchestra members heads)
 
 #### Are there any new features we should look to add?
+* Adding a large selection of possible accompaniments would be important for experience musicians. You could have options to download certain music, so that it is accessible to all users
+* This might be impossible, but maybe the app can have analysis of your playing, such as the number of stops/mistakes, the tempo, etc. This would be useful information in reviewing your performances.
 
 ## Person #2
 
@@ -40,7 +42,7 @@
 * I can't use the piano when wearing the headset
 
 #### Are there any new features we should look to add?
-* maybe add a piano in the app that I can play
+* add a piano in the app that I can play
 
 ## Person #3
 
