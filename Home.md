@@ -21,7 +21,7 @@
 
 #### Are there any new features we should look to add?
 
-## Person #3
+## Person #2
 
 #### Background
 * Another family member who is a middle school student, and who has a little experience with playing the piano. She’s been taking lessons for a few months and enjoys it very much.
@@ -42,7 +42,7 @@
 #### Are there any new features we should look to add?
 * maybe add a piano in the app that I can play
 
-## Person #2
+## Person #3
 
 #### Background
 * A friend who has no experience in music but has been thinking about learning to play the guitar. He doesn't particularly want to perform on a stage, but does think it would be a good experience.
@@ -53,7 +53,6 @@
 #### How large is your desire to practice on stage, and with real-time accompaniment?
 * I don't really care about real-time accompaniment, especially since I am a beginner. However, I do want to play with other people, perhaps in a duet or something where I play the guitar, and someone else sings. 
 * Playing on stage is not much of a concern for me right now, since I still have to learn to play first. But again, it might be fun to learn while you play with other people.
-
 
 #### What are some good features of the application?
 * Good design, seems like a real stage with audience members.
